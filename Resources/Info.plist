@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundleDisplayName</key>
+	<string>TurboMac</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>$(PRODUCT_BUNDLE_PACKAGE_TYPE)</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>it</string>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>it</string>
+	</array>
+	<key>CFBundleAllowMixedLocalizations</key>
+	<false/>
+	<key>LSMinimumSystemVersion</key>
+	<string>$(MACOSX_DEPLOYMENT_TARGET)</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.utilities</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSHumanReadableCopyright</key>
+	<string>TurboMac — uso personale</string>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>TurboMac usa «Eventi di Sistema» per leggere e gestire gli elementi di login e il Finder per svuotare il Cestino quando lo chiedi tu.</string>
+	<key>NSDesktopFolderUsageDescription</key>
+	<string>TurboMac analizza la Scrivania solo quando lo chiedi tu, per trovare duplicati e file da riordinare.</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>TurboMac analizza la cartella Documenti solo quando lo chiedi tu, per misurare lo spazio e trovare duplicati.</string>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>TurboMac analizza la cartella Download per trovare installer vecchi, download interrotti e duplicati.</string>
+	<key>NSRemovableVolumesUsageDescription</key>
+	<string>TurboMac può salvare l'elenco dei programmi su una chiavetta USB.</string>
+	<key>NSNetworkVolumesUsageDescription</key>
+	<string>TurboMac analizza i dischi di rete solo quando lo chiedi tu.</string>
+</dict>
+</plist>
